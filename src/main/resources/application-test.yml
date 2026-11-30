@@ -1,0 +1,9 @@
+spring:
+  config:
+    import:
+      - classpath:config/test/mysql.yml
+      - classpath:config/test/redis.yml
+
+logging:
+  level:
+    com.gamecenter: DEBUG

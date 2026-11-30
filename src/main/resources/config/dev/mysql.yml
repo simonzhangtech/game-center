@@ -1,0 +1,5 @@
+spring:
+  datasource:
+    url: ${MYSQL_URL:jdbc:mysql://localhost:3306/game_center?useUnicode=true&characterEncoding=UTF-8&serverTimezone=UTC&sslMode=DISABLED&allowPublicKeyRetrieval=true}
+    username: ${MYSQL_USERNAME:game_center}
+    password: ${MYSQL_PASSWORD:game_center_dev}
